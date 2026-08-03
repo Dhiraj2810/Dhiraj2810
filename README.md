@@ -64,19 +64,6 @@ A compact visual summary — percentages are approximate and can be edited.
   <img src="https://img.shields.io/badge/Hashcat-Familiar-282C34?style=flat-square" alt="Hashcat" />
   <img src="https://img.shields.io/badge/Tor-Familiar-6B6B6B?style=flat-square" alt="Tor" />
 </p>
-## Contributions & Open Source
-I contribute to libraries and tooling that improve developer experience and product reliability.
-
-- GitHub contributions: (your activity will appear here when this README is live)
-- Open-source highlights:
-  - Contributed bug fixes and features to [project-one](https://github.com/yourname/project-one)
-  - Wrote documentation and CI workflows for [project-two](https://github.com/yourname/project-two)
-- Want to work together? Open an issue or DM me on LinkedIn/Twitter.
-
-Trophies & more:
-![trophy](https://github-profile-trophy.vercel.app/?username=Dhiraj2810&theme=radical)
-
----
 
 ## Selected Projects
 Pin these repositories on your GitHub profile for best visibility.
@@ -96,12 +83,6 @@ Tip: Provide a 1-line description for each project, and add badges for status, l
 
 ---
 
-## GitHub Stats
-![Dhiraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dhiraj2810&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhiraj2810&layout=compact&theme=radical)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Dhiraj2810&theme=radical)
-
----
 
 ## Contact & Resume
 - Email: dhiraj@example.com
