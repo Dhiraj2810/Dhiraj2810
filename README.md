@@ -10,13 +10,13 @@
 ---
 
 ## About Me
-I'm a full-stack developer focused on building fast, reliable, maintainable web applications. I enjoy open-source, developer tools, and automations that save time. I like mentoring and learning cloud-native patterns.
+I'm a Full-Stack Developer and Cyber Security practitioner. I build scalable, maintainable web applications and also perform ethical security research and penetration testing in controlled, legal environments. I enjoy solving hard engineering problems, automating workflows, and improving security posture through tooling and assessments.
 
-- 🔭 Currently working on: project-X (link below)
-- 🌱 Learning: advanced cloud infra, ML infra and observability
-- 👯 Looking to collaborate on: open-source tooling, developer productivity tools
-- 💬 Ask me about: JavaScript, TypeScript, Node.js, Python, performance
-- ⚡ Fun fact: I automate boring tasks and love keyboard shortcuts
+- 🔭 Currently building: project-X (link below)
+- 🌱 Learning: advanced cloud infra, ML infra, and blue/red-team tooling
+- 👯 Open to: collaboration on full-stack apps, security tooling, and CTF write-ups
+- 💬 Ask me about: web development, APIs, deployment, threat modelling, and pentesting methodology
+- ⚡ Fun fact: I automate repetitive tasks and run personal lab environments for security testing
 
 ---
 
