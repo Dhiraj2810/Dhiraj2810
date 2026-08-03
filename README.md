@@ -20,24 +20,50 @@ I'm a full-stack developer focused on building fast, reliable, maintainable web 
 
 ---
 
-## Languages I master
-Proficiency is indicative — update as you like.
+## Languages & Skills (colorful & visual)
+A compact visual summary — percentages are approximate and can be edited.
 
-- JavaScript — █████▉ 95%
-- TypeScript — █████▊ 90%
-- Python — ████▉ 85%
-- SQL / Postgres — ████▏ 75%
-- Docker / DevOps — ███▉ 70%
+### Full-Stack & Data
+<!-- Skill badges show name + % and a small level badge -->
+<p>
+  <img src="https://img.shields.io/badge/Python-95%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/pandas-Proficient-09A4B8?style=flat-square&logo=pandas" alt="pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-Proficient-F7931E?style=flat-square&logo=scikitlearn" alt="scikit-learn" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-92%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-85%25-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/C-Basic-00599C?style=flat-square&logo=c" alt="C" />
+  <img src="https://img.shields.io/badge/C++-Basic-00599C?style=flat-square&logo=c%2B%2B" alt="C++" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/SQL-80%25-003B57?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL/Postgres" />
+  <img src="https://img.shields.io/badge/MongoDB-75%25-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Docker-80%25-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git/GitHub-Proficient-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Cloud-AWS/GCP/Azure-6f42c1?style=for-the-badge&logo=amazon-aws" alt="Cloud" />
+</p>
 
-(Bars above are visual; replace with badges or icons you prefer. Example badge below:)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-4.9-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-containers-2496ED?logo=docker&logoColor=white)
-
----
-
+### Cyber Security & Labs
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-Proficient-1A1A1A?style=for-the-badge&logo=kali-linux" alt="Kali" />
+  <img src="https://img.shields.io/badge/VMware-Proficient-607078?style=flat-square&logo=vmware" alt="VMware" />
+  <img src="https://img.shields.io/badge/Metasploit-Intermediate-6e5494?style=flat-square&logo=metasploit" alt="Metasploit" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Burp_Suite-Intermediate-CC4B37?style=for-the-badge&logo=burpsuite" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Nmap-Intermediate-73C22E?style=flat-square&logo=nmap" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Wireshark-Intermediate-005C9C?style=flat-square&logo=wireshark" alt="Wireshark" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/SQLmap-Familiar-FF6F00?style=flat-square" alt="SQLmap" />
+  <img src="https://img.shields.io/badge/Hashcat-Familiar-282C34?style=flat-square" alt="Hashcat" />
+  <img src="https://img.shields.io/badge/Tor-Familiar-6B6B6B?style=flat-square" alt="Tor" />
+</p>
 ## Contributions & Open Source
 I contribute to libraries and tooling that improve developer experience and product reliability.
 
