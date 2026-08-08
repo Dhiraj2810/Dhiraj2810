@@ -1,0 +1,31 @@
+Sr No,Topics
+1,Shared Responsibility Model
+2,Cloud Service Models & Security (SaaS, PaaS, IaaS)
+3,Cloud Deployment Models (Public, Private, Hybrid, Community)
+4,Threats in Cloud Computing (Data Breach, Data Loss, Account Hijacking)
+5,Identity and Access Management (IAM)
+6,Encryption (Data-at-rest and Data-in-transit)
+7,Network Security (Firewalls, VPNs, Security Groups, VPC)
+8,Multi-Factor Authentication (MFA)
+9,Cloud Access Security Brokers (CASBs)
+10,Cloud Security Posture Management (CSPM)
+11,Data Classification and Labeling
+12,Tokenization and Data Masking
+13,Backup and Disaster Recovery
+14,Compliance & Regulatory Requirements (GDPR, HIPAA, PCI DSS)
+15,Data Sovereignty
+16,Cloud Logging and Monitoring
+17,Security Information and Event Management (SIEM)
+18,Incident Response in Cloud
+19,Cloud Forensics
+20,Principle of Least Privilege
+21,Vulnerability Assessment and Audits
+22,Patch Management
+23,Infrastructure as Code (IaC) Security
+24,Zero Trust Architecture
+25,Serverless Security
+26,Container Security
+27,Cloud Native Security Tools
+28,Security Policies and Compliance Management
+29,Vendor Risk Assessment
+30,Employee Security Training
